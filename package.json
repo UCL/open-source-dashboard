@@ -19,8 +19,8 @@
   },
   "devDependencies": {
     "@dotenvx/dotenvx": "^2.38.2",
-    "concurrently": "^10.0.7",
-    "prettier": "^3.10.1",
+    "concurrently": "^10.1.0",
+    "prettier": "^3.10.3",
     "yaml": "^2.9.1"
   }
 }
