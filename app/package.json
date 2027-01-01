@@ -47,7 +47,7 @@
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-primer-react": "^9.4.0",
     "eslint-plugin-react": "^7.37.5",
-    "glob": "^14.0.6",
+    "glob": "^15.0.19",
     "prettier": "^3.10.1",
     "yaml": "^2.9.1"
   }
